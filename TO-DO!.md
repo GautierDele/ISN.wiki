@@ -35,4 +35,4 @@ Messages d'erreur lorsque l'on créé un bateau trop près du bord ou que le tir
 
 **Images**
 
-Images pour "mode" + "Jouer contre un Ordi/Ami"
+Images pour "mode" + "Facile/Moyen/Difficile"
