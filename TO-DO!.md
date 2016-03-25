@@ -31,7 +31,7 @@ Même si cela était censé être ma partie je pense qu'il est réalisable reste
 
 **Message d'erreurs**
 
-Messages d'erreur lorsque l'on créé un bateau trop près du bord ou que le tir est sur une case "touché" ou "a l'eau"
+Messages d'erreur lorsque l'on créé un bateau trop près du bord ou que le tir est sur une case "touché" ou "a l'eau" FAIT PAR GAUTIER
 
 **Images**
 
