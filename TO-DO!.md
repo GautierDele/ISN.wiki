@@ -1,8 +1,7 @@
 ### **Paul:**
 **Fonction ghost de bateau:**
 
-Cette fonction permet a l'utilisateur d'afficher où son bateau va apparaître avant de le placer à l'aide d'un     
-clic droit + un bateau semi transparent **FAIT**
+Cette fonction permet a l'utilisateur d'afficher où son bateau va apparaître avant de le placer à l'aide d'un clic droit + un bateau semi transparent **FAIT**
 
 ***
 
